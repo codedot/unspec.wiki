@@ -1,3 +1,13 @@
+<p>Research and development initiative</p>
+
+<ul>
+<li>focused on creating an asynchronous interaction software framework for developing and testing purposes,</li>
+<li>based on the approach of <a href="http://arxiv.org/abs/1204.3372">blind graph rewriting</a>,</li>
+<li>using the interfaces by <a href="http://www.opengroup.org/">The Open Group</a> and <a href="http://www.w3.org/">World Wide Web Consortium</a>.</li>
+</ul>
+
+For further information, please contact via <a href="mailto:info@euromake.com">e-mail</a>.
+
 <h2>Task statement</h2>
 
 <p>Implements <a href="http://pubs.opengroup.org/onlinepubs/9699919799/">IEEE 1003.1</a> with all the <a href="http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap02.html#tag_02_01_06">options</a> disabled and <a href="http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/limits.h.html#tag_13_24">system limits</a> set to their minimum acceptable values. Implementation is real-time in the sense of implementation-defined system clock which need not correspond to real-time clock.</p>
