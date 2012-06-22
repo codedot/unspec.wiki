@@ -1,4 +1,4 @@
-<h1>Task statement</h1>
+<h2>Task statement</h2>
 
 <p>Implements <a href="http://pubs.opengroup.org/onlinepubs/9699919799/">IEEE 1003.1</a> with all the <a href="http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap02.html#tag_02_01_06">options</a> disabled and <a href="http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/limits.h.html#tag_13_24">system limits</a> set to their minimum acceptable values. Implementation is real-time in the sense of implementation-defined system clock which need not correspond to real-time clock.</p>
 
