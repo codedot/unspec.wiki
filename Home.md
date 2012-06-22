@@ -8,11 +8,11 @@
 
 For further information, please contact via <a href="mailto:info@euromake.com">e-mail</a>.
 
-<h2>Task statement</h2>
+<h1>Task statement</h1>
 
 <p>Implements <a href="http://pubs.opengroup.org/onlinepubs/9699919799/">IEEE 1003.1</a> with all the <a href="http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap02.html#tag_02_01_06">options</a> disabled and <a href="http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/limits.h.html#tag_13_24">system limits</a> set to their minimum acceptable values. Implementation is real-time in the sense of implementation-defined system clock which need not correspond to real-time clock.</p>
 
-<h3>Requirements</h3>
+<h2>Requirements</h2>
 
 <ol>
 <li>Implementation supports exactly one user ID, namely 0. Every possible login name (see <code>_POSIX_LOGIN_NAME_MAX</code>) has the same user ID and its home directory set to <code>/</code>. Implementation supports multiple logins.</li>
@@ -21,7 +21,7 @@ For further information, please contact via <a href="mailto:info@euromake.com">e
 <li>Any actions that are described as producing implementation-defined, unspecified, or undefined results or where implementations may vary as well as use of obsolescent facilities shall immediately be followed by indicating an error message pointing to the relevant area of IEEE 1003.1. System halt shall follow that error when allowed. Otherwise, corresponding utility failure exit shall follow the error unless required to survive.</li>
 </ol>
 
-<h2>Rationale</h2>
+<h1>Rationale</h1>
 
 <p>Since C-Language Development Utilities are optional functionality, and the&nbsp;<code>c99</code>&nbsp;utility is the only way to compile an application, System Interfaces are not required to be actually implemented. That is, mandatory Shell and Utilities are the only functionality which is required to be implemented, of course, in conformance with Base Definitions and System Interfaces.</p>
 
