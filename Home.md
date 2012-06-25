@@ -7,7 +7,7 @@
 3. Implementation has exactly one file system with its root at `/` which may be non-conforming.
 4. Any actions that are described as producing implementation-defined, unspecified, or undefined results or where implementations may vary as well as use of obsolescent facilities shall immediately be followed by indicating an error message pointing to the relevant area of IEEE 1003.1-2008. System halt shall follow that error when allowed. Otherwise, corresponding utility failure exit shall follow the error unless required to survive.
 
-# Rationale
+### Rationale
 
 Since C-Language Development Utilities are optional functionality, and the `c99` utility is the only way to compile an application, System Interfaces are not required to be actually implemented. That is, mandatory Shell and Utilities are the only functionality which is required to be implemented, of course, in conformance with Base Definitions and System Interfaces.
 
