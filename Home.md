@@ -1,4 +1,4 @@
-**Task statement:** implements [IEEE 1003.1-2008](http://pubs.opengroup.org/onlinepubs/9699919799/) with all the [options](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap02.html#tag_02_01_06) disabled and [system limits](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/limits.h.html#tag_13_24) set to their minimum acceptable values. Implementation is real-time in the sense of implementation-defined system clock which need not correspond to real-time clock.
+Implementation of [IEEE 1003.1-2016](http://pubs.opengroup.org/onlinepubs/9699919799/) with all the [options](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap02.html#tag_02_01_06) disabled and [system limits](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/limits.h.html#tag_13_24) set to their minimum acceptable values. Implementation is real-time in the sense of implementation-defined system clock which need not correspond to real-time clock.
 
 ### Requirements
 
